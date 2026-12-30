@@ -1,0 +1,18 @@
+[package]
+name = "overtrue-laravel-mail-aliyun"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+description = "Laravel for Rust mail transport for Alibaba Cloud DirectMail."
+keywords = ["aliyun", "directmail", "mail", "email"]
+
+[dependencies]
+laravel-rust.workspace = true
+overtrue-mail-aliyun = { version = "0.1.0", path = "../overtrue-mail-aliyun" }
+serde_json.workspace = true
+reqwest.workspace = true
